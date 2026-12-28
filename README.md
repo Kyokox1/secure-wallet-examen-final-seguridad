@@ -4,6 +4,24 @@ Billetera electrónica segura desarrollada como examen final de INF781 (UATF · 
 Informática). Arquitectura desacoplada: **backend Laravel 13 (API REST)** + **frontend
 React (SPA)**, comunicándose por HTTP/JSON, con base de datos **PostgreSQL**.
 
+<!-- demo -->
+
+### Características
+
+- Registro con billetera automática, consulta de saldo y recargas simuladas.
+- Transferencias en dos pasos, de Bs 1 a Bs 5000, con código TOTP cuando superan Bs 500.
+- Verificación en dos pasos con Google Authenticator u otra aplicación compatible.
+- Historial de movimientos con filtros, y panel de administración con usuarios y auditoría.
+- Bloqueo temporal tras cinco intentos fallidos, rotación de tokens y cierre de sesión en el servidor.
+
+### Cómo usarlo
+
+1. Entra como `usuario1@securewallet.test` con la contraseña `Usuario1#2026`.
+2. Recarga saldo desde el panel principal.
+3. En "Enviar dinero", transfiere a `usuario2@securewallet.test` y confirma el envío.
+4. Revisa el movimiento en "Historial".
+5. Entra como `admin@securewallet.test` con `Admin#2026Seguro` para ver los usuarios y la auditoría.
+
 Repositorio con dos carpetas principales:
 
 ```
