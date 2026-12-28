@@ -4,7 +4,9 @@ Billetera electrónica segura desarrollada como examen final de INF781 (UATF · 
 Informática). Arquitectura desacoplada: **backend Laravel 13 (API REST)** + **frontend
 React (SPA)**, comunicándose por HTTP/JSON, con base de datos **PostgreSQL**.
 
-<!-- demo -->
+**Demo:** https://securewallet-kyokox1.vercel.app
+
+Elige un usuario de prueba en la pantalla de inicio de sesión. Los datos son de ejemplo y cualquiera puede modificarlos: no uses información real.
 
 ### Características
 
