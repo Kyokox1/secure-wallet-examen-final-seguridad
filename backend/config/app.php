@@ -2,6 +2,9 @@
 
 return [
 
+    // true en demos públicas: la auditoría no guarda la IP de los visitantes
+    'ocultar_ip' => (bool) env('OCULTAR_IP', false),
+
     /*
     |--------------------------------------------------------------------------
     | Application Name

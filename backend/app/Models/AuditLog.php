@@ -21,4 +21,17 @@ class AuditLog extends Model
     {
         return $this->belongsTo(User::class);
     }
+
+    /**
+     * En la demo pública cualquiera puede leer la auditoría: no se guarda la IP real.
+     */
+    protected static function booted(): void
+    {
+        static::creating(function (self $log): void {
+            if (config('app.ocultar_ip')) {
+                $log->ip_address = '0.0.0.0';
+                $log->user_agent = null;
+            }
+        });
+    }
 }
